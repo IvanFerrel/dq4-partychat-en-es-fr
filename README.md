@@ -40,7 +40,7 @@ The language follows your DS or emulator firmware setting (in DeSmuME: *Config â
 - Alena, Kiryl and Borya keep their **Zamoksvan accent** in Spanish and French, as in the official DS translations.
 - Existing save files work.
 - The Square Enix / ArtePiazza splash screens are shorter and skippable, and the ESRB online notice is removed (inherited from the original party chat patch).
-- Tested in game on emulator (DeSmuME).
+- Tested in game on DeSmuME and melonDS (standalone and as RetroArch cores).
 
 ## How it was made
 
